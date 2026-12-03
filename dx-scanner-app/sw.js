@@ -1,5 +1,5 @@
 // DX Scanner offline worker. Bump VERSION whenever the files change.
-const VERSION = 'dx-scanner-v4';
+const VERSION = 'dx-scanner-v14';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
